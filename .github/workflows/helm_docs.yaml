@@ -24,7 +24,7 @@ jobs:
     - name: Checkout Code
       uses: actions/checkout@44c2b7a8a4ea60a981eaca3cf939b5f4305c123b
     - name: Generate docs for helm chart - chart/k8gb/README.md
-      uses: docker://jnorwood/helm-docs@sha256:717bd8f770bd1d25ccf79c876f1420e105832f2d6bbde12170405f58f540cb2d
+      uses: docker://jnorwood/helm-docs@sha256:7461e4371ac7fe04f1d7057d65f4c3b60c15e3c3485c246a793e82a4ae58d60a
       with:
         args: --template-files=_helm-docs-template.gotmpl
     - name: Create Pull Request
